@@ -1430,7 +1430,119 @@ LEGACY_EXPORTS = {
 }
 
 
-def lane_discrepancies(root, lanes):
+# The cumulative flag is the last argument of these; some lanes wrote it as "T"/"F" (dc-n4kx5).
+FLAG_FUNCTIONS = {"BETA.DIST", "BINOM.DIST", "NEGBINOM.DIST", "F.DIST", "GAMMA.DIST", "GAMMADIST", "CHISQ.DIST",
+                  "T.DIST", "NORM.DIST", "NORMDIST", "LOGNORM.DIST", "POISSON.DIST", "POISSON", "EXPON.DIST",
+                  "EXPONDIST", "WEIBULL.DIST", "WEIBULL", "HYPGEOM.DIST", "NORM.S.DIST", "BINOMDIST"}
+# Functions whose array arguments some lanes flattened into scalars: more arguments than these
+# take is not a call Excel answered (dc-n4kx5: STEYX, ZTEST and the SUMX* family).
+MAX_ARGUMENTS = {"STEYX": 2, "ZTEST": 3, "Z.TEST": 3, "SUMX2MY2": 2, "SUMXMY2": 2, "SUMX2PY2": 2}
+# Attested Touchstone profiles whose readings wrote CompatibilityVersion as "None".
+ATTESTED_COMPATIBILITY_2 = ("218a399794f8", "c3a4f8036703")
+
+
+def repaired_witness(function, witness, tally):
+    """Lane encodings the readers refuse, repaired where their meaning is unambiguous (counted)."""
+    args = []
+    for i, a in enumerate(witness["args"]):
+        if a in ("bool:TRUE", "bool:FALSE"):
+            a = a == "bool:TRUE"
+            tally["repaired: 'bool:TRUE'/'bool:FALSE' argument"] += 1
+        elif a in ("T", "F", "0xT", "0xF") and function in FLAG_FUNCTIONS and i == len(witness["args"]) - 1:
+            a = a.endswith("T")
+            tally["repaired: 'T'/'F' cumulative flag"] += 1
+        args.append(a)
+    expected = witness["expected_bits"]
+    if isinstance(expected, str) and expected.startswith("error:") and "#" + expected[6:] in ERRORS:
+        expected = "error:" + ERRORS["#" + expected[6:]]
+        tally["repaired: 'error:SPILL!' result spelling"] += 1
+    return args, expected
+
+
+def repaired_capture(capture, source, tally):
+    capture = dict(capture)
+    for key in ("excel_build", "cpu", "platform", "bitness"):
+        if key in capture and not isinstance(capture[key], str):
+            capture[key] = str(capture[key])
+            tally[f"repaired: {key} not a string"] += 1
+    invocation = capture.get("invocation")
+    if isinstance(invocation, dict) and invocation.get("compatibility_version") in ("None", None) \
+            and "compatibility_version" in invocation:
+        if any(env in str(source.get("source", "")) for env in ATTESTED_COMPATIBILITY_2):
+            capture["invocation"] = dict(invocation, compatibility_version="2")
+            tally["repaired: compatibility_version 'None' on an attested env -> '2'"] += 1
+        else:
+            capture["invocation"] = {k: v for k, v in invocation.items() if k != "compatibility_version"}
+            tally["repaired: compatibility_version 'None' dropped"] += 1
+    cpu = capture.get("cpu", "")
+    if cpu.endswith(", AuthenticAMD"):
+        capture["cpu"] = "AuthenticAMD"
+        tally["repaired: CPU identifier string -> 'AuthenticAMD'"] += 1
+    return capture
+
+
+def file_discrepancies(root, lane, path, tally):
+    """One bank-rows file's (row, basis) pairs; raises for a file that is not a readable WitnessSet."""
+    found = []
+    for bank in [read(path)] if path.suffix == ".json" else read(path):
+        if not isinstance(bank, dict) or bank.get("format") != "dnacalc-witness-set/1":
+            raise ValueError("not a WitnessSet")
+        function = bank["function"]
+        if not FUNCTION.fullmatch(function):
+            raise ValueError("not a worksheet function")
+        sources = {entry["id"]: entry for entry in bank["readings"]}
+        for witness in bank["witnesses"]:
+            source = sources[witness["reading"]]
+            capture = repaired_capture(fields(source), source, tally)
+            if not all(capture.get(key) for key in ("excel_build", "cpu", "timestamp")):
+                raise ValueError("missing Excel build, CPU or timestamp")
+            args, expected = repaired_witness(function, witness, tally)
+            if function in MAX_ARGUMENTS and len(args) > MAX_ARGUMENTS[function]:
+                tally["refused rows: array arguments flattened into scalars"] += 1
+                continue
+            if function == "FORMULATEXT" and lane == "na3":
+                tally["refused rows: FORMULATEXT formula probe, not a call"] += 1
+                continue
+            cpu = capture["cpu"].lower()
+            if not cpu.startswith(("intel", "genuineintel", "amd ", "authenticamd")):
+                tally["refused rows: CPU neither Intel nor AMD"] += 1
+                continue
+            index = witness.get("result_index")
+            if index is not None and not (isinstance(index, list) and len(index) == 2
+                                          and all(isinstance(v, int) and v >= 1 for v in index)):
+                tally["refused rows: result_index not a 1-based (row, column) pair"] += 1
+                continue
+            expected = outcome(expected)
+            row = {"function": function, "args": [scalar(a) for a in args],
+                   "expected_bits": expected, "original_source": source["source"],
+                   "source": path.relative_to(root).as_posix(), "locator": witness["id"], **capture}
+            if not isinstance(row["locator"], str):
+                tally["refused rows: locator not a string"] += 1
+                continue
+            if index is not None:
+                row["result_index"] = index
+            actual = witness.get("calc_func")
+            if actual is not None:
+                try:
+                    actual = recorded_outcome(actual, expected)
+                except (ValueError, KeyError, TypeError):
+                    actual = None
+                    tally["repaired: unreadable calc_func dropped"] += 1
+            if actual is not None:
+                if comparison_word(actual) != comparison_word(expected):
+                    found.append((row, {"recorded": actual}))
+            elif path.stem in LEGACY_EXPORTS.get(lane, ()):
+                found.append((row, None))
+            else:
+                found.append((row, {"reported_by_lane": True}))
+    return found
+
+
+def lane_discrepancies(root, lanes, tally=None, refusals=None):
+    """Every lane's declared discrepancies. A file that cannot be read is refused alone, counted by
+    reason in `tally` and named in `refusals`; the rest of its lane is still read (dc-n4kx5)."""
+    tally = Counter() if tally is None else tally
+    refusals = defaultdict(list) if refusals is None else refusals
     for lane in lanes:
         if not re.fullmatch(r"[a-zA-Z0-9_-]+", lane):
             raise ValueError(f"invalid lane: {lane}")
@@ -1439,33 +1551,16 @@ def lane_discrepancies(root, lanes):
         for path in lane_files(root, lane, False):
             if path.suffix not in (".json", ".jsonl"):
                 continue
-            for bank in [read(path)] if path.suffix == ".json" else read(path):
-                if bank.get("format") != "dnacalc-witness-set/1":
-                    raise ValueError(f"{path}: expected WitnessSet format")
-                function = bank["function"]
-                if not FUNCTION.fullmatch(function):
-                    raise ValueError(f"{path}: invalid function {function}")
-                sources = {entry["id"]: entry for entry in bank["readings"]}
-                for witness in bank["witnesses"]:
-                    source = sources[witness["reading"]]
-                    capture = fields(source)
-                    if not all(capture.get(key) for key in ("excel_build", "cpu", "timestamp")):
-                        raise ValueError(f"{path}: missing Excel build, CPU or timestamp")
-                    expected = outcome(witness["expected_bits"])
-                    row = {"function": function, "args": [scalar(a) for a in witness["args"]],
-                           "expected_bits": expected, "original_source": source["source"],
-                           "source": path.relative_to(root).as_posix(), "locator": witness["id"], **capture}
-                    if "result_index" in witness:
-                        row["result_index"] = witness["result_index"]
-                    actual = witness.get("calc_func")
-                    if actual is not None:
-                        actual = recorded_outcome(actual, expected)
-                        if comparison_word(actual) != comparison_word(expected):
-                            yield row, {"recorded": actual}
-                    elif path.stem in LEGACY_EXPORTS.get(lane, ()):
-                        yield row, None
-                    else:
-                        yield row, {"reported_by_lane": True}
+            try:
+                found = file_discrepancies(root, lane, path, tally)
+            except (ValueError, KeyError, TypeError, IndexError, UnicodeError, json.JSONDecodeError) as error:
+                reason = str(error).split(":")[0][:60] or type(error).__name__
+                if isinstance(error, KeyError):
+                    reason = f"missing key {error}"
+                tally[f"refused files: {reason}"] += 1
+                refusals[lane].append(f"{path.name}: {type(error).__name__}: {error}"[:200])
+                continue
+            yield from found
 
 
 def run_judge(options, output, inputs=None):
@@ -1530,7 +1625,8 @@ def harvest_discrepancies(options):
             reports.append(output)
         lanes = options.lanes or sorted(path.parent.name for path in root.glob("*/bank-rows"))
         legacy = defaultdict(list)
-        for row, basis in lane_discrepancies(root, lanes):
+        tally, refusals = Counter(), defaultdict(list)
+        for row, basis in lane_discrepancies(root, lanes, tally, refusals):
             if basis is None:
                 legacy[row["source"].split("/")[0]].append(row)
             else:
@@ -1591,9 +1687,12 @@ def harvest_discrepancies(options):
     atomic_write(manifest, ("\n".join(entries) + "\n").encode())
     added = sum(sum(tally.values()) for tally in counts.values())
     if options.report:
-        audit = {"added": added, "total": len(rows), "by_lane": counts}
+        audit = {"added": added, "total": len(rows), "by_lane": counts,
+                 "repairs_and_refusals": dict(sorted(tally.items())), "refused_files": dict(sorted(refusals.items()))}
         atomic_write(options.report, (dump(audit) + "\n").encode())
     print(f"{added} added; {len(rows)} discrepancy rows retained in {len(by_lane)} archives")
+    for reason, count in sorted(tally.items()):
+        print(f"  {count:7d}  {reason}")
 
 
 def main():

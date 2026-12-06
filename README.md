@@ -72,7 +72,12 @@ Rows persist after they match. The original study archives remain available for 
 
 Finished lanes submit discrepant observations as WitnessSet JSON in `<lane>/bank-rows/`,
 with the Excel build, CPU, timestamp and original source. The harvester scans these folders
-by default. Pass `--intake-only` to ingest new lane rows between archive comparisons, or
+by default. It reads file by file: a file that is not a readable WitnessSet is refused alone and
+counted by reason, and the rest of its lane is still read. Lane encodings with one meaning are
+repaired and counted (`bool:TRUE` arguments, `T`/`F` cumulative flags, `error:SPILL!`,
+CompatibilityVersion `None` on the attested en-ZA envs, the CPU identifier string, integer
+bitness); rows with flattened array arguments or formula probes are refused and counted. The
+`--report` JSON lists every count and every refused file (DnaCalc dc-n4kx5). Pass `--intake-only` to ingest new lane rows between archive comparisons, or
 `--current-report <jsonl>` to reuse a `witness discrepancies` comparison.
 
 ```text
