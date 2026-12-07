@@ -1459,6 +1459,9 @@ def repaired_witness(function, witness, tally):
     return args, expected
 
 
+WS2_FORMULA_SOURCES = ("Touchstone ws2/subnormal-r2-answers.json", "Touchstone ws2/subnormal-r4-answers.json")
+
+
 def repaired_capture(capture, source, tally):
     capture = dict(capture)
     for key in ("excel_build", "cpu", "platform", "bitness"):
@@ -1474,6 +1477,14 @@ def repaired_capture(capture, source, tally):
         else:
             capture["invocation"] = {k: v for k, v in invocation.items() if k != "compatibility_version"}
             tally["repaired: compatibility_version 'None' dropped"] += 1
+    # Lane ws2 computed its subnormal arguments inside the formula; no cell holds one, and Excel's
+    # answers (#DIV/0! for every subnormal GAMMA.INV shape, 0 and 1 from BETA.DIST) are not those of
+    # a written +0. DnaCalc pt9a re-asked 44 of these rows with exact in-formula producers on
+    # 2026-12-08 (Excel 16.0.20625.20174) and got every recorded answer (dc-6332.18).
+    if str(source.get("source", "")) in WS2_FORMULA_SOURCES \
+            and not (capture.get("invocation") or {}).get("input_transport"):
+        capture["invocation"] = dict(capture.get("invocation") or {}, input_transport="formula_computed")
+        tally["repaired: ws2 subnormal arguments computed in the formula -> input_transport 'formula_computed'"] += 1
     cpu = capture.get("cpu", "")
     if cpu.endswith(", AuthenticAMD"):
         capture["cpu"] = "AuthenticAMD"
