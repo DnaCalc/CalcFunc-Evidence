@@ -1585,8 +1585,8 @@ def harvest_discrepancies(options):
     evidence, root = options.evidence, options.runs
     rows = {}
     counts = defaultdict(Counter)
-    # dc-uxtku: preserve the failed capture in recaptures, outside active scoring.
-    recapture = evidence / "recaptures/excel-20625/dc-uxtku.json"
+    # dc-uxtku: preserve the failed capture in the hold record, outside active scoring.
+    recapture = evidence / "held-observations/dc-uxtku.json"
     held = {}
     encountered_holds = set()
 

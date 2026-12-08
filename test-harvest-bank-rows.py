@@ -11,7 +11,7 @@ import unittest
 
 
 HERE = Path(__file__).resolve().parent
-RECAPTURE = Path("recaptures/excel-20625/dc-uxtku.json")
+RECAPTURE = Path("held-observations/dc-uxtku.json")
 SWEEP = Path("readings/excel-20527/discrepancies/sweep.json")
 
 

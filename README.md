@@ -70,7 +70,7 @@ in `discrepancies-manifest.tsv`. The harvester compares archived Excel observati
 the current CalcFunc and retains earlier differences when a paired CalcFunc result is recorded.
 Rows persist after they match. The original study archives remain available for research.
 The 59 unreproduced FORECAST.ETS.SEASONALITY observations from sweep record `00009555`
-are preserved in `recaptures/excel-20625/dc-uxtku.json`. The harvester holds those exact
+are preserved in `held-observations/dc-uxtku.json`. The harvester holds those exact
 readings from active scoring, including on later imports of the original lane files.
 
 Finished lanes submit discrepant observations as WitnessSet JSON in `<lane>/bank-rows/`,
