@@ -1,0 +1,3289 @@
+{
+  "beads": [
+    "dc-uxtku",
+    "dc-j9k.752",
+    "dc-j9k.753",
+    "dc-j9k.754",
+    "dc-j9k.755",
+    "dc-j9k.756"
+  ],
+  "scope": "FORECAST.ETS.SEASONALITY, sweep record 00009555 attempt 00000001, seed 12518789781608678188",
+  "reason": "These 59 original #NUM! readings could not be reproduced on the same inputs. Preserve their provenance and omit them from active judgments.",
+  "rechecks": [
+    {
+      "excel_build": "16.0.20625.20142",
+      "source": "dc-j9k.756, GovertvanDrimmelen comment 2026-12-03, ww33/probes/pxl23-seasonality.txt",
+      "result": "Earlier build on Windows answered #N/A for the unequal-size inputs from dc-j9k.752 through .755 and 0 for the equal-size row dc-j9k.756."
+    },
+    {
+      "excel_build": "16.0.20625.20174",
+      "source": "dna-firehorse:~/codex-runs/fzx1/uxtku-reask.log and uxtku-equal-size-control.log",
+      "result": "58/58 #N/A for exact arrays, 58/58 #N/A for worksheet ranges, both row-vector timelines included. The equal-size 59th row gives 0."
+    }
+  ],
+  "rows": [
+    {
+      "args": [
+        [
+          [
+            "0x3f2926f172212007"
+          ],
+          [
+            "0x40c02ef4cf274813"
+          ],
+          [
+            "0x408de89aedcae827"
+          ],
+          [
+            "0xbf2530ec16abaa6b"
+          ],
+          [
+            "0x3e892f861d98ae09"
+          ],
+          [
+            "0x3e181c8e48cf819e"
+          ]
+        ],
+        [
+          [
+            "0xc16611c882e388f8"
+          ],
+          [
+            "0x3ee5aef61d13814e"
+          ],
+          [
+            "0x41536b1e307c46b9"
+          ],
+          [
+            "0x4079d5aceff2c070"
+          ],
+          [
+            "0x4130e68b59b948aa"
+          ]
+        ],
+        "0xc0aa7673df31f0d9",
+        "0x3fce02cc3f827005"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00013",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x3fe74890fd0d92db"
+          ],
+          [
+            "0x401793851a6d8668"
+          ],
+          [
+            "0x41968c6c56c7c1e7"
+          ],
+          [
+            "0x3ffcae66551094de"
+          ]
+        ],
+        [
+          [
+            "0xc07c96dc39e887fc"
+          ],
+          [
+            "0x41466af0f9c4b01d"
+          ],
+          [
+            "0x3f32aa8c91f28b8d"
+          ],
+          [
+            "0x3f7a9d250b3e89ad"
+          ],
+          [
+            "0x3e8a269a7096f6b9"
+          ]
+        ],
+        "0xbefa275ce0ae07a0",
+        "0x0000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00007",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402c000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ]
+        ],
+        "0x3fe8000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00059",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0002.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402c000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ]
+        ],
+        "0x3fefffe7ba375f31",
+        "0x4024000000000000",
+        "0x4020000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00040",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402c000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ]
+        ],
+        [
+          [
+            "0x3ff0000000000000"
+          ],
+          [
+            "0x4000000000000000"
+          ],
+          [
+            "0x4008000000000000"
+          ],
+          [
+            "0x4010000000000000"
+          ]
+        ],
+        "0x0000000000000000",
+        "0x4008000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "0x0000000000000000"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00048",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402c000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ]
+        ],
+        [
+          [
+            "0xbf407690f1586dce",
+            "0x3f90d85c58e66263"
+          ]
+        ],
+        "0x3ff0000000000000",
+        "0x4014000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00050",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402c000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ]
+        ],
+        [
+          [
+            "0xbfcf5644428093a1",
+            "0x3f403a9b61e90f40",
+            "0x3f65e77b7bf63dc7"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00052",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x0000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00041",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3fd0000000000000",
+        "0x3ff0000000000000",
+        "0x3ff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00029",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3fd0000000000000",
+        "0x3ff0000000000000",
+        "0xbff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00045",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3fd0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00049",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3fe0000000000000",
+        "0x4000000000000000",
+        "0xbfe0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00038",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3fe8000000000000",
+        "0x4000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00046",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3ff0000000000000",
+        "0x0000000000000000",
+        "0x3ff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00033",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        "0x3ff0000000000000",
+        "0x3e7ad7f29abcaf48"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00044",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        [
+          [
+            "0xc017c8ab7862cd40"
+          ],
+          [
+            "0xc06f6eb654c0f8c5"
+          ],
+          [
+            "0x40723443efad7cae"
+          ],
+          [
+            "0xc076ea5aba34dc8a"
+          ],
+          [
+            "0xc06e36f2c1901adc"
+          ]
+        ],
+        "0x0000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00054",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4024000000000000"
+          ],
+          [
+            "0x4028000000000000"
+          ],
+          [
+            "0x402e000000000000"
+          ],
+          [
+            "0x402a000000000000"
+          ],
+          [
+            "0x4030000000000000"
+          ],
+          [
+            "0x4033000000000000"
+          ],
+          [
+            "0x4031000000000000"
+          ],
+          [
+            "0x4034000000000000"
+          ]
+        ],
+        [
+          [
+            "0xc061767959071f74"
+          ],
+          [
+            "0xc074c2643f223d34"
+          ],
+          [
+            "0x40366913c29eb3e0"
+          ],
+          [
+            "0xc050db3efdb6a9e4"
+          ]
+        ],
+        "0xc033000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00035",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x404fcfc65483bab0"
+          ],
+          [
+            "0x404838e397cbda40"
+          ],
+          [
+            "0x4074f844271b5e2e"
+          ]
+        ],
+        [
+          [
+            "0xc078aa6f9bdf543a"
+          ],
+          [
+            "0xc07de5d027e52b82"
+          ]
+        ],
+        "0x4000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00058",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0002.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4059000000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405a400000000000"
+          ],
+          [
+            "0x405f400000000000"
+          ],
+          [
+            "0x405cc00000000000"
+          ],
+          [
+            "0x4060e00000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x4061800000000000"
+          ]
+        ],
+        "0x0000000000000000",
+        "0x4024000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00039",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4059000000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405a400000000000"
+          ],
+          [
+            "0x405f400000000000"
+          ],
+          [
+            "0x405cc00000000000"
+          ],
+          [
+            "0x4060e00000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x4061800000000000"
+          ]
+        ],
+        "0x0000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00047",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4059000000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405a400000000000"
+          ],
+          [
+            "0x405f400000000000"
+          ],
+          [
+            "0x405cc00000000000"
+          ],
+          [
+            "0x4060e00000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x4061800000000000"
+          ]
+        ],
+        "0x3fd0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00037",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4059000000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405a400000000000"
+          ],
+          [
+            "0x405f400000000000"
+          ],
+          [
+            "0x405cc00000000000"
+          ],
+          [
+            "0x4060e00000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x4061800000000000"
+          ]
+        ],
+        "0x3ff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00042",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x4059000000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405a400000000000"
+          ],
+          [
+            "0x405f400000000000"
+          ],
+          [
+            "0x405cc00000000000"
+          ],
+          [
+            "0x4060e00000000000"
+          ],
+          [
+            "0x405b800000000000"
+          ],
+          [
+            "0x4060400000000000"
+          ],
+          [
+            "0x405e000000000000"
+          ],
+          [
+            "0x4061800000000000"
+          ]
+        ],
+        [
+          [
+            "0x3ff0000000000000"
+          ],
+          [
+            "0x4000000000000000"
+          ],
+          [
+            "0x4008000000000000"
+          ],
+          [
+            "0x4010000000000000"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00043",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x406d29c2ae061734"
+          ],
+          [
+            "0x4078eb084754a1dc"
+          ],
+          [
+            "0x40481c0054a760f0"
+          ],
+          [
+            "0x407c6a7cd5443cae"
+          ]
+        ],
+        [
+          [
+            "0x3ff0000000000000"
+          ],
+          [
+            "0x4000000000000000"
+          ],
+          [
+            "0x4008000000000000"
+          ],
+          [
+            "0x4010000000000000"
+          ],
+          [
+            "0x4014000000000000"
+          ],
+          [
+            "0x4018000000000000"
+          ],
+          [
+            "0x401c000000000000"
+          ],
+          [
+            "0x4020000000000000"
+          ]
+        ],
+        "0x3ff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00031",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x409f3c1d81472398"
+          ],
+          [
+            "0x41db465738b7c133"
+          ],
+          [
+            "0x4191fe4469f397ce"
+          ]
+        ],
+        [
+          [
+            "0xc190626f01ad048c"
+          ],
+          [
+            "0x3f7dadf4325f39c5"
+          ]
+        ],
+        "0x3f6dfba3e090427f"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00008",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0x8031fa182c40c60d"
+          ],
+          [
+            "0x4260000000000000"
+          ],
+          [
+            "0x433fffffffffffff"
+          ]
+        ],
+        [
+          [
+            "0xc202a05f20000000"
+          ],
+          [
+            "0x3cd203af9ee75616"
+          ],
+          [
+            "0x3ddb7cdfd9d7bdbb"
+          ],
+          [
+            "0x3f50624dd2f1a9fc"
+          ],
+          [
+            "0xc076800000000000"
+          ],
+          [
+            "0x8010000000000000"
+          ],
+          [
+            "0x3f50624dd2f1a9fc"
+          ]
+        ],
+        "0xc028000000000000",
+        "0xbff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00001",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xbf1a36e2eb1c432d"
+          ],
+          [
+            "0x8010000000000000"
+          ],
+          [
+            "0xc059000000000000"
+          ],
+          [
+            "0xbfb999999999999a"
+          ]
+        ],
+        [
+          [
+            "0xbf50624dd2f1a9fc"
+          ],
+          [
+            "0xbf50624dd2f1a9fc"
+          ]
+        ],
+        "0x40c3880000000000",
+        "0xc058e00000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00004",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xbf856ff147ed6051"
+          ],
+          [
+            "0x3f771abbe4da8579"
+          ],
+          [
+            "0xc0766e88832f8567"
+          ]
+        ],
+        "0x3fd0000000000000",
+        "0xc024000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00051",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xbf9b05d5628ff721"
+          ],
+          [
+            "0xc09aeb1f5fea168d"
+          ],
+          [
+            "0xbf4253082c84404e"
+          ],
+          [
+            "0x3e470869ed69b28c"
+          ]
+        ],
+        [
+          [
+            "0xbeadee0456fa90f6"
+          ],
+          [
+            "0x40a4e90e5e1b552a"
+          ],
+          [
+            "0xc0865439337a645b"
+          ]
+        ],
+        "0x3f3a3d6e0bb4b1ac",
+        "0x3ffad0dd82b6c424"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00011",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xbfb999999999999a"
+          ],
+          [
+            "0x3f847ae147ae147b"
+          ],
+          [
+            "0x3fe0000000000000"
+          ],
+          [
+            "0x408f400000000000"
+          ],
+          [
+            "0x3ff0000000000000"
+          ]
+        ],
+        [
+          [
+            "0xd4b249ad2594c37d"
+          ],
+          [
+            "0x2b2bff2ee48e0530"
+          ],
+          [
+            "0x3e7ad7f29abcaf48"
+          ],
+          [
+            "0x3e7ad7f29abcaf48"
+          ]
+        ],
+        "0x27a0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00002",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xbff3e62445903d7a"
+          ],
+          [
+            "0xc0acee8c9aaa1eb2"
+          ],
+          [
+            "0x41d286d1615bbcf4"
+          ]
+        ],
+        [
+          [
+            "0xc1b6b0e0deb56f73"
+          ],
+          [
+            "0x41565df31b387038"
+          ],
+          [
+            "0x418b3d7324e3eebe"
+          ],
+          [
+            "0x3f75758485bc1a46"
+          ],
+          [
+            "0x3ef2bc2ec77aedba"
+          ],
+          [
+            "0x3f4400b2d7ce4a82"
+          ],
+          [
+            "0x3e121328dc749841"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00012",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc000000000000000"
+          ],
+          [
+            "0x0000000000000000"
+          ],
+          [
+            "0x4076800000000000"
+          ],
+          [
+            "0xbcd203af9ee75616"
+          ],
+          [
+            "0xc340000000000000"
+          ],
+          [
+            "0x3f1a36e2eb1c432d"
+          ]
+        ],
+        [
+          [
+            "0xbe7ad7f29abcaf48"
+          ],
+          [
+            "0x433fffffffffffff"
+          ]
+        ],
+        "0x404e000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00006",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc011bfe1d8177280"
+          ],
+          [
+            "0x408226e2ab88ba86"
+          ],
+          [
+            "0x4072af3715e0c8b4"
+          ]
+        ],
+        [
+          [
+            "0xc0845d5bc1a83094"
+          ],
+          [
+            "0x408ad26d5d96ee7e"
+          ]
+        ],
+        null
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00025",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc01dd3a3f27df02f"
+          ],
+          [
+            "0xbeab2f2c779a86f6"
+          ],
+          [
+            "0x3e60fd9328c3fa16"
+          ],
+          [
+            "0x3e1e228a6d3f9dcb"
+          ]
+        ],
+        [
+          [
+            "0xc0ed337b9eaa7925"
+          ],
+          [
+            "0xbef0d4edc63366df"
+          ],
+          [
+            "0x3f2d15791110d510"
+          ],
+          [
+            "0x41c3e5b90cb562fe"
+          ],
+          [
+            "0x3ef29c0ee0a70ff7"
+          ]
+        ],
+        "0x66f9661b0c8caa71",
+        "0x411ac220a44d6eda"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00015",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc0334dbc636eff80"
+          ],
+          [
+            "0x40869004d69e693d"
+          ],
+          [
+            "0xc0454c7788f43380"
+          ],
+          [
+            "0x408d56e2d694ce38"
+          ],
+          [
+            "0xc08784542dc8bc3a"
+          ],
+          [
+            "0x4076bc28c5970ec0"
+          ],
+          [
+            "0xc0746dc52d4709c2"
+          ]
+        ],
+        [
+          [
+            "0xc071c083f8a47166"
+          ],
+          [
+            "0x408c9823395cf42c"
+          ],
+          [
+            "0x4086d22cf66f7c10"
+          ],
+          [
+            "0x4046475f5c0ad900"
+          ],
+          [
+            "0x402f359af8e6a100"
+          ],
+          [
+            "0x4073a244b0d84b8e"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00021",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc04101c9c7c67290"
+          ],
+          [
+            "0x40464558b1ec3150"
+          ],
+          [
+            "0x406b5a99697122e0"
+          ]
+        ],
+        [
+          [
+            "0xc06354b987350188"
+          ],
+          [
+            "0xc069f165fac15450"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00034",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc04495dfa2ac32c9"
+          ],
+          [
+            "0xc12c9a38df7fada1"
+          ],
+          [
+            "0x3f97b22b82e7166e"
+          ],
+          [
+            "0x41c9bf64aa903219"
+          ]
+        ],
+        [
+          [
+            "0xbfb2db2c9b9fd460"
+          ],
+          [
+            "0x3e5669a89b499a47"
+          ],
+          [
+            "0x3ecb7763abc68cee"
+          ],
+          [
+            "0x4013505fb7478599"
+          ],
+          [
+            "0x4011b4ec7dc3751a"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00019",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc05c5bc73c96b140"
+          ],
+          [
+            "0x4072a1ee8d6b632e"
+          ]
+        ],
+        [
+          [
+            "0xc076d15a6877faa6"
+          ],
+          [
+            "0x40692cdfde38c318"
+          ],
+          [
+            "0xc0477beaab203f00"
+          ],
+          [
+            "0x4074dd01d6dc98ce"
+          ]
+        ],
+        "0x0000000000000000",
+        "0x4034000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00055",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc0637f7bc6e02fd8"
+          ],
+          [
+            "0x407d5eaefcabc0a0"
+          ],
+          [
+            "0xc06c194fd01c0b2a"
+          ],
+          [
+            "0x407c793ca3bac0f2"
+          ],
+          [
+            "0xc0554b6c50bd8dac"
+          ]
+        ],
+        [
+          [
+            "0x3ff0000000000000"
+          ],
+          [
+            "0x4000000000000000"
+          ],
+          [
+            "0x4008000000000000"
+          ],
+          [
+            "0x4010000000000000"
+          ],
+          [
+            "0x4014000000000000"
+          ],
+          [
+            "0x4018000000000000"
+          ],
+          [
+            "0x401c000000000000"
+          ],
+          [
+            "0x4020000000000000"
+          ]
+        ],
+        "0x3ff0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00057",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0002.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc06863f32e0914be"
+          ],
+          [
+            "0xc05d1b6939bcb53c"
+          ],
+          [
+            "0xc04d3da5a3459268"
+          ],
+          [
+            "0xc0698b1e269c5996"
+          ]
+        ],
+        "0x3ff0000000000000",
+        "0x3ff0000000000000",
+        "0xc010000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00056",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc075242099350462"
+          ],
+          [
+            "0x408ae70e43f6076c"
+          ],
+          [
+            "0x4076860425f6a9ac"
+          ],
+          [
+            "0x4084e2afdadb2172"
+          ]
+        ],
+        [
+          [
+            "0xc081d72b6fa44cc6"
+          ],
+          [
+            "0x4086c31c82d1b10b"
+          ],
+          [
+            "0x40609dd945017200"
+          ],
+          [
+            "0x408786a02dc2bac6"
+          ],
+          [
+            "0x408a2e85f0b3517a"
+          ],
+          [
+            "0x4052447022360180"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00027",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc0760f90180f549e"
+          ],
+          [
+            "0x407cb1e3829c3080"
+          ],
+          [
+            "0x4079bb55e12c5be2"
+          ],
+          [
+            "0xc07a1755226d38c3"
+          ]
+        ],
+        [
+          [
+            "0xc0545a5330b882e8"
+          ],
+          [
+            "0x40525789a5f760e8"
+          ],
+          [
+            "0x4063425e20073f54"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00053",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc076421e0f567850"
+          ],
+          [
+            "0x406762f960f97298"
+          ]
+        ],
+        [
+          [
+            "0xc06199b46d5c4d48"
+          ],
+          [
+            "0x4079965610edaba8"
+          ],
+          [
+            "0xc064c7c0f58b281a"
+          ],
+          [
+            "0xc05d8308b1aa1b08"
+          ]
+        ],
+        "0xc010000000000000",
+        "0x4014000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00030",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc07a8d11f5bf6562"
+          ],
+          [
+            "0x4089f337624d6f13"
+          ],
+          [
+            "0xc083ccca3b5b859d"
+          ],
+          [
+            "0xc08523a095407fbc"
+          ]
+        ],
+        [
+          [
+            "0xc08214a63f93683c"
+          ],
+          [
+            "0x406bed9f3cf1bb18"
+          ],
+          [
+            "0x407151e917508f0c"
+          ],
+          [
+            "0x40854e56ab89b71c"
+          ],
+          [
+            "0x408d9a018c66ae52"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00024",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc07ce7b76e430274"
+          ],
+          [
+            "0x407f3497b87bd856"
+          ],
+          [
+            "0xc06ba2a659c196ac"
+          ],
+          [
+            "0x404424c9380421f0"
+          ],
+          [
+            "0xc04f819c11834778"
+          ]
+        ],
+        [
+          [
+            "0xc068b5293609fc04"
+          ],
+          [
+            "0xc0703ba4f887bcfb"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00032",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc086b5079f83cec9"
+          ],
+          [
+            "0xc0885b72a7de2a77"
+          ]
+        ],
+        [
+          [
+            "0xc08a75dca79afcd4"
+          ],
+          [
+            "0x4088bc7b4764645a"
+          ],
+          [
+            "0xc0855266d41a7814"
+          ],
+          [
+            "0xc0805deb70ed8f74"
+          ],
+          [
+            "0xc0774ef84c310c72"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00022",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc08c21cf52375e06"
+          ],
+          [
+            "0x4089eac4d5a5b264"
+          ],
+          [
+            "0x405fbacb99933d80"
+          ],
+          [
+            "0xc075626a5ea7f920"
+          ],
+          [
+            "0x407ea32fdd17f720"
+          ],
+          [
+            "0x4050b148b8403cd0"
+          ]
+        ],
+        [
+          [
+            "0xc082f1eff89f01a4"
+          ],
+          [
+            "0x4081775dc5180ec4"
+          ],
+          [
+            "0x407714e5f99a418c"
+          ],
+          [
+            "0xc06bf0979a975ca4"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00023",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc08cb2a425e46bbb"
+          ],
+          [
+            "0x3f283768375088eb"
+          ],
+          [
+            "0x3e82a5e863f39228"
+          ],
+          [
+            "0x408eebf2218fcc74"
+          ],
+          [
+            "0x3e8f25af2d12daf4"
+          ],
+          [
+            "0x3eee6398e8c891db"
+          ]
+        ],
+        [
+          [
+            "0xbef0f447a76c3bd7"
+          ],
+          [
+            "0x3e106b904f0ea595"
+          ],
+          [
+            "0x410f57ce4d7f944d"
+          ],
+          [
+            "0x411c1e736bf20ab7"
+          ],
+          [
+            "0x3e5acca7164a4763"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00014",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc08d16b3c80b5e4a"
+          ],
+          [
+            "0x407cda8596071a78"
+          ],
+          [
+            "0x407a583fbf32c47c"
+          ],
+          [
+            "0x406bf88484ca1128"
+          ],
+          [
+            "0x40848e8a29698208"
+          ],
+          [
+            "0x408c1af3d00ad63a"
+          ],
+          [
+            "0xc07004e82e685238"
+          ]
+        ],
+        [
+          [
+            "0xc0872b1faaef53b5"
+          ],
+          [
+            "0x40885505da920510"
+          ]
+        ],
+        "0x4008000000000000",
+        "0xbff8000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00026",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc08ec6def330849b"
+          ],
+          [
+            "0x406533f09e83e414"
+          ],
+          [
+            "0x408c31a222e73cbf"
+          ]
+        ],
+        [
+          [
+            "0xc082cb019a6d2738"
+          ],
+          [
+            "0x406fe695cd39cc90"
+          ],
+          [
+            "0xc07489578b4d9e20"
+          ],
+          [
+            "0x408b40c6b1e75ba4"
+          ],
+          [
+            "0x408d8bc8adc1a3ee"
+          ],
+          [
+            "0xc04c84cb39757700"
+          ]
+        ],
+        "0xbfe0000000000000",
+        "0x4024000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00028",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc0a0cf6105e95052"
+          ]
+        ],
+        [
+          [
+            "0xc072c0c8ae92a2d0"
+          ],
+          [
+            "0xbfa2d0bab1ace0e8"
+          ],
+          [
+            "0xc0c8bfe16441bc47"
+          ]
+        ],
+        "0x3fe0000000000000",
+        "0x3e7ad7f29abcaf48"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00036",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0001.json",
+      "timestamp": "2026-12-02T13:48:48Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc0f5cbc2f13e9e0b"
+          ],
+          [
+            "0x40f6533812bb9f40"
+          ],
+          [
+            "0x3fc151e453202759"
+          ],
+          [
+            "0x3efd952a90375c0a"
+          ],
+          [
+            "0xbe4b09b9ffb5484a"
+          ],
+          [
+            "0x3ec818cc1a9692e0"
+          ]
+        ],
+        [
+          [
+            "0xbee4cede7a785e1e"
+          ],
+          [
+            "0xbe8959138603eb60"
+          ],
+          [
+            "0x3efd657c93f29bfe"
+          ]
+        ],
+        "0xbfd8a88deb84635a",
+        "0xc060ec716ada1017"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00010",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc0f8012ebdc8c8f3"
+          ],
+          [
+            "0x40ef02a2bc7ea8d9"
+          ],
+          [
+            "0xbe5e86f2f9aedde9"
+          ],
+          [
+            "0x41752a97ef9606eb"
+          ]
+        ],
+        [
+          [
+            "0xc1b265e056d704fd"
+          ],
+          [
+            "0x4007da9c46b2ed16"
+          ],
+          [
+            "0x40a3ab886d06e20a"
+          ],
+          [
+            "0x41a47d0c0cdabd88"
+          ],
+          [
+            "0x409028a58a2b9b9b"
+          ]
+        ],
+        "0x1f7182a72a225ba3",
+        "0x86e8ae079f139656"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00017",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc11c20f37c07e3ac"
+          ],
+          [
+            "0x40e2bd86c7d61066"
+          ],
+          [
+            "0x3ee0f53a50af5188"
+          ],
+          [
+            "0x41151a0e4e4a7f02"
+          ],
+          [
+            "0x407eea43295c32bf"
+          ]
+        ],
+        [
+          [
+            "0xbf623b686275eadc"
+          ],
+          [
+            "0x4064ca0a3b5b743a"
+          ],
+          [
+            "0x3f79d2d58a2e87e5"
+          ],
+          [
+            "0x3f6b5cb50e68f7b0"
+          ],
+          [
+            "0x40ee38bc1853559f"
+          ],
+          [
+            "0xbe1d9e995680f713"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00018",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc1766fd6aa5d4890"
+          ],
+          [
+            "0x40b552b1808a1aab"
+          ]
+        ],
+        [
+          [
+            "0xc0d3effdd1fde785"
+          ],
+          [
+            "0x3eebcad2694ec614"
+          ],
+          [
+            "0x40c46db27355d71d"
+          ],
+          [
+            "0xc0262ddf9156af80"
+          ],
+          [
+            "0x41123f0ffc9ad331"
+          ],
+          [
+            "0x3f913b72d674235e"
+          ],
+          [
+            "0x41a15821642e6c8b"
+          ]
+        ],
+        "0x12bb02a5b9abfbf4"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00020",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc17fb54c1f19671e"
+          ],
+          [
+            "0x3ea57c1cbcf5025b"
+          ],
+          [
+            "0xc01fb24a4836f33b"
+          ],
+          [
+            "0xbfdcc125560884ee"
+          ],
+          [
+            "0xc1ac9fa26af8c779"
+          ],
+          [
+            "0xc0e1a873849fb396"
+          ]
+        ],
+        [
+          [
+            "0xc025fc3042f3bc3f"
+          ],
+          [
+            "0x41d93d41d8c23ed9"
+          ]
+        ],
+        "0xc145e3744423937a"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00016",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xc198ebe5b2db71bc"
+          ],
+          [
+            "0x3f692210ee842071"
+          ],
+          [
+            "0x417364b2ef843e31"
+          ]
+        ],
+        [
+          [
+            "0xbe28ab608a8a1e63"
+          ],
+          [
+            "0x40068dceb1818842"
+          ],
+          [
+            "0x3f83cdfb671e64d1"
+          ],
+          [
+            "0xbe376f20122072eb"
+          ]
+        ],
+        "0x0000000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00009",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xd4b249ad2594c37d"
+          ],
+          [
+            "0x3e7ad7f29abcaf48"
+          ],
+          [
+            "0xc076800000000000"
+          ],
+          [
+            "0xc059000000000000"
+          ],
+          [
+            "0xbd719799812dea11"
+          ],
+          [
+            "0x3fb999999999999a"
+          ],
+          [
+            "0x3ff0000000000000"
+          ]
+        ],
+        [
+          [
+            "0xbff0000000000000"
+          ],
+          [
+            "0x3f50624dd2f1a9fc"
+          ],
+          [
+            "0x41c0000000000000"
+          ],
+          [
+            "0x0000000000000000"
+          ]
+        ],
+        "0xbfe0000000000000"
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00005",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    },
+    {
+      "args": [
+        [
+          [
+            "0xffefffffffffffff"
+          ],
+          [
+            "0x8031fa182c40c60d"
+          ],
+          [
+            "0x408f400000000000"
+          ],
+          [
+            "0x3cd203af9ee75616"
+          ]
+        ],
+        [
+          [
+            "0x7e37e43c8800759c"
+          ],
+          [
+            "0x2b2bff2ee48e0530"
+          ],
+          [
+            "0x3cd203af9ee75616"
+          ],
+          [
+            "0x3cd203af9ee75616"
+          ],
+          [
+            "0x41c0000000000000"
+          ],
+          [
+            "0x4000000000000000"
+          ],
+          [
+            "0x54b249ad2594c37d"
+          ]
+        ]
+      ],
+      "bitness": "64-bit",
+      "cpu": "AMD Ryzen 7 4800H with Radeon Graphics",
+      "discrepancy": {
+        "recorded": "error:NA"
+      },
+      "excel_build": "16.0.20625.20142",
+      "expected_bits": "error:Num",
+      "function": "FORECAST.ETS.SEASONALITY",
+      "invocation": {
+        "cell_layout": "touchstone/1-bulk",
+        "compatibility_version": "2",
+        "date_system": "1900",
+        "decimal_separator": ".",
+        "input_transport": "cell_value2_bulk",
+        "thousands_separator": " "
+      },
+      "locator": "sweep-FORECAST.ETS.SEASONALITY-00003",
+      "original_source": "/home/ubuntu/codex-runs/sweep/state/00009555/00000001/attempt.json",
+      "platform": "Windows",
+      "source": "sweep/bank-rows/FORECAST.ETS.SEASONALITY-12518789781608678188-00000001-0000.json",
+      "timestamp": "2026-12-02T13:48:47Z"
+    }
+  ]
+}

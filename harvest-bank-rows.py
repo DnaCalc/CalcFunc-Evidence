@@ -1585,8 +1585,27 @@ def harvest_discrepancies(options):
     evidence, root = options.evidence, options.runs
     rows = {}
     counts = defaultdict(Counter)
+    # dc-uxtku: preserve the failed capture in recaptures, outside active scoring.
+    recapture = evidence / "recaptures/excel-20625/dc-uxtku.json"
+    held = {}
+    encountered_holds = set()
+
+    def location(row):
+        return row["source"], row["locator"], row.get("original_source"), row.get("timestamp")
+
+    if recapture.is_file():
+        held = {location(row): discrepancy_key(row) for row in read(recapture)["rows"]}
+
+    def is_held(row):
+        key = location(row)
+        if key in held and discrepancy_key(row) == held[key]:
+            encountered_holds.add(key)
+            return True
+        return False
 
     def retain(row, basis):
+        if is_held(row):
+            return
         row = {key: value for key, value in row.items() if value is not None}
         key = discrepancy_key(row)
         lane = row["source"].split("/")[0]
@@ -1604,6 +1623,9 @@ def harvest_discrepancies(options):
             rel = line.split("\t", 1)[0]
             previous_entries[Path(rel).stem] = line
         for row in archived_rows(evidence, DISCREPANCIES, DISCREPANCY_MANIFEST):
+            if is_held(row):
+                repaired_lanes.add(row["source"].split("/")[0])
+                continue
             corrected = restore_study_arguments(row)
             if corrected == row:
                 rows[discrepancy_key(row)] = row
@@ -1700,8 +1722,12 @@ def harvest_discrepancies(options):
     if options.report:
         audit = {"added": added, "total": len(rows), "by_lane": counts,
                  "repairs_and_refusals": dict(sorted(tally.items())), "refused_files": dict(sorted(refusals.items()))}
+        if encountered_holds:
+            audit["held"] = len(encountered_holds)
         atomic_write(options.report, (dump(audit) + "\n").encode())
     print(f"{added} added; {len(rows)} discrepancy rows retained in {len(by_lane)} archives")
+    if encountered_holds:
+        print(f"{len(encountered_holds)} original sweep 00009555 observations held (dc-uxtku)")
     for reason, count in sorted(tally.items()):
         print(f"  {count:7d}  {reason}")
 
