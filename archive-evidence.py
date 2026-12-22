@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
 """Archive OxFunc's git-ignored oracle evidence into this repository as deterministic gzip blobs.
 
-Mirrors ``<source>/cache`` and ``<source>/runs`` (default source: ``../OxFunc/smart-fuzzer``)
+Mirrors ``<source>/cache`` and ``<source>/runs`` (``<source>`` is an OxFunc smart-fuzzer folder)
 into ``cache/`` and ``runs/`` here, one ``<path>.gz`` per file, with a ``manifest.tsv`` of raw and
 compressed sizes and SHA-256 hashes. Blobs are written with an empty gzip name field and
 ``mtime=0`` (the ``gzip -n`` convention), so an unchanged file produces a byte-identical blob and
 git stores nothing new for it. Third-party binaries listed in ``EXCLUDED_PREFIXES`` are hashed
 into ``excluded.tsv`` but never copied.
 
-    python archive-evidence.py archive            # refresh blobs and manifest from the source tree
+    python archive-evidence.py archive --source <dir> # refresh blobs and manifest from the source tree
     python archive-evidence.py verify --sample 50 # decompress a random manifest sample and compare hashes
     python archive-evidence.py verify --all       # decompress everything and compare hashes
     python archive-evidence.py restore <dir>      # decompress every blob into <dir>, verifying hashes
@@ -92,6 +92,9 @@ class Set:
 SETS = {
     'oracle': Set('oracle', ROOTS, '', 'manifest.tsv', 'excluded.tsv'),
     'w109': Set('w109', ('work/w109',), '', 'w109-manifest.tsv', 'w109-excluded.tsv'),
+    # The W111 set: the September 2026 live judging campaign's answers and generated inputs, and the
+    # W108 comparison of the x87 chains on two processors (DnaCalc dc-jnt.2, 2026-12-23).
+    'w111': Set('w111', ('work/w111', 'work/w108'), '', 'w111-manifest.tsv', 'w111-excluded.tsv'),
     'studies': Set('studies', ('readings/excel-20527/studies',), '',
                    'studies-manifest.tsv', 'studies-excluded.tsv'),
     'discrepancies': Set('discrepancies', ('readings/excel-20527/discrepancies',), '',
@@ -232,6 +235,9 @@ def decompress_hash(blob, out: Path | None = None) -> tuple[int, str]:
 
 def cmd_archive(args: argparse.Namespace) -> int:
     chosen = SETS[args.set]
+    if args.source is None:
+        print('archive needs --source <directory holding the files>', file=sys.stderr)
+        return 2
     source = args.source.resolve()
     dest = args.dest.resolve()
     manifest_path = dest / chosen.manifest
@@ -379,10 +385,11 @@ def cmd_restore(args: argparse.Namespace) -> int:
 def main() -> int:
     here = Path(__file__).resolve().parent
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument('--source', type=Path, default=here.parent / 'OxFunc' / 'smart-fuzzer', help='directory holding cache/ and runs/')
+    ap.add_argument('--source', type=Path, default=None,
+                    help='archive only: directory holding the files to add (cache/ and runs/, or work/)')
     ap.add_argument('--dest', type=Path, default=here, help='this repository root')
     ap.add_argument('--set', choices=sorted(SETS), default='oracle',
-                    help='manifest to use for the oracle, W109, studies or discrepancies archive')
+                    help='manifest to use for the oracle, W109, W111, studies or discrepancies archive')
     sub = ap.add_subparsers(dest='command', required=True)
     a = sub.add_parser('archive')
     a.add_argument('--level', type=int, default=6)

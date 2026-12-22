@@ -56,6 +56,28 @@ evidence is "AMD Ryzen 7 4800H with Radeon Graphics" (Windows, 64-bit Excel). A 
 `capture_provenance` names a build was read on that build; a bank without the block has no
 recorded build, and DnaCalc's witness judge labels it unknown rather than guessing one.
 
+## The W111 answers (DnaCalc dc-jnt.2, 2026-12-23)
+
+A third set, with `w111-manifest.tsv` and `w111-excluded.tsv` (empty: every file was stored). It holds
+two folders of `OxFunc/smart-fuzzer/work` that existed only on the owner's disk, 159 files:
+
+- `work/w111/`: Excel answers, the generated inputs and the run records of OxFunc's W111 campaign,
+  157 files. The 78 `answers-*.json` files hold 97,873 answers for 35 functions, 96,549 of them
+  distinct by function and arguments. Some may repeat answers in `cache/` or `runs/`.
+- `work/w108/`: two files of EXP and LN results that compare x87 hosts with Excel, from the earlier
+  W108 campaign. They are not part of the 97,873.
+
+Every W111 answer file records its Excel build (16.0 build 20430, 64-bit) and processor. **None records
+the locale**: the language, region and separators Excel used are unknown, so do not assume them. This matters
+for answers that contain text, such as BAHTTEXT and FIXED. Excel was read on
+24 and 25 September 2026 (`captured_utc` in each file); the W108 files date from 23 August 2026, by their
+modification time.
+
+```text
+python archive-evidence.py --set w111 verify --all
+python archive-evidence.py --set w111 restore <target directory>
+```
+
 ## Study archives and discrepancy witnesses (DnaCalc dc-j9k.65)
 
 `readings/excel-20527/studies/<lane>.json.gz` stores exact Excel answers from completed study
@@ -114,13 +136,13 @@ Intel discrepancy bank totals.
 ## Refresh
 
 ```text
-python archive-evidence.py archive
+python archive-evidence.py archive --source <OxFunc smart-fuzzer folder>
 git add -A
 git commit -m "Refresh evidence archive"
 git push
 ```
 
-The source tree defaults to `../OxFunc/smart-fuzzer`. Archive a campaign run once it has finished rather than re-committing a growing one. Blobs whose source file disappeared are reported, not deleted. Any new commit here moves away from the commit DnaCalc pins: DnaCalc's `infra_m0_6__restore_roundtrip` fails until `migration/evidence/oxfunc-smart-fuzzer.json` names the new commit. After a refresh, that record's manifest hashes, counts and labels need updating too.
+OxFunc is retired and its working folder is gone, so there is nothing left to refresh from; the command stays for a restored copy of that folder. Archive a campaign run once it has finished rather than re-committing a growing one. Blobs whose source file disappeared are reported, not deleted. Any new commit here moves away from the commit DnaCalc pins: DnaCalc's `infra_m0_6__restore_roundtrip` fails until `migration/evidence/oxfunc-smart-fuzzer.json` names the new commit. After a refresh, that record's manifest hashes, counts and labels need updating too.
 
 ## Verify and restore
 
