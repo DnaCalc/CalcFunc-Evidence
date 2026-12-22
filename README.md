@@ -63,7 +63,8 @@ two folders of `OxFunc/smart-fuzzer/work` that existed only on the owner's disk,
 
 - `work/w111/`: Excel answers, the generated inputs and the run records of OxFunc's W111 campaign,
   157 files. The 78 `answers-*.json` files hold 97,873 answers for 35 functions, 96,549 of them
-  distinct by function and arguments. Some may repeat answers in `cache/` or `runs/`.
+  distinct by function and arguments. All of them are also in
+  `cache/oracle-20430/build-20430/` (see below).
 - `work/w108/`: two files of EXP and LN results that compare x87 hosts with Excel, from the earlier
   W108 campaign. They are not part of the 97,873.
 
@@ -77,6 +78,16 @@ modification time.
 python archive-evidence.py --set w111 verify --all
 python archive-evidence.py --set w111 restore <target directory>
 ```
+
+**This set is not scored a second time (DnaCalc dc-mdn6p, 2026-12-23).** Compared by function and exact
+arguments, all 96,549 distinct answers stand in `cache/oracle-20430/build-20430/<FUNCTION>.jsonl`, the 35
+files of the same functions, with the same answer each: none is missing and none differs. DnaCalc's
+witness bank already reads that cache through `manifest.tsv`, so `w111-manifest.tsv` is left out of it. The
+35 functions, every answer dropped for this one reason: ACCRINTM, ACOSH, ASINH, BAHTTEXT, COUPDAYBS,
+COUPDAYS, COUPDAYSNC, COUPNCD, COUPNUM, COUPPCD, DAYS360, DISC, DOLLARDE, DOLLARFR, FIXED, INTRATE, KURT,
+LOGNORM.DIST, MROUND, NETWORKDAYS, NETWORKDAYS.INTL, NORMDIST, PRICEDISC, PRICEMAT, RECEIVED, ROUND,
+ROUNDDOWN, ROUNDUP, SKEW, TBILLEQ, TBILLPRICE, TBILLYIELD, WORKDAY, WORKDAY.INTL, YEARFRAC. DnaCalc of that
+day agrees with all of them. The files stay as the originals the cache was made from.
 
 ## Study archives and discrepancy witnesses (DnaCalc dc-j9k.65)
 
