@@ -104,7 +104,9 @@ the current CalcFunc and retains earlier differences when a paired CalcFunc resu
 Rows persist after they match. The original study archives remain available for research.
 The 59 unreproduced FORECAST.ETS.SEASONALITY observations from sweep record `00009555`
 are preserved in `held-observations/dc-uxtku.json`. The harvester holds those exact
-readings from active scoring, including on later imports of the original lane files.
+readings from active scoring, including on later imports of the original lane files. In the same way
+`held-observations/dc-mdn6p-array-results.json` keeps 655 readings of array results without a usable
+answer; the same questions, asked again, are in `readings/cell-context/functions-sweep-again-*.json`.
 
 Finished lanes submit discrepant observations as WitnessSet JSON in `<lane>/bank-rows/`,
 with the Excel build, CPU, timestamp and original source. The harvester scans these folders

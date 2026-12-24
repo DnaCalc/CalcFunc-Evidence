@@ -1585,16 +1585,16 @@ def harvest_discrepancies(options):
     evidence, root = options.evidence, options.runs
     rows = {}
     counts = defaultdict(Counter)
-    # dc-uxtku: preserve the failed capture in the hold record, outside active scoring.
-    recapture = evidence / "held-observations/dc-uxtku.json"
+    # Captures that Excel's later answers show to be wrong stay in the hold records, outside
+    # active scoring: dc-uxtku, and the rows without a usable answer of dc-mdn6p.
     held = {}
     encountered_holds = set()
 
     def location(row):
         return row["source"], row["locator"], row.get("original_source"), row.get("timestamp")
 
-    if recapture.is_file():
-        held = {location(row): discrepancy_key(row) for row in read(recapture)["rows"]}
+    for record in sorted((evidence / "held-observations").glob("*.json")):
+        held.update((location(row), discrepancy_key(row)) for row in read(record)["rows"])
 
     def is_held(row):
         key = location(row)
@@ -1727,7 +1727,7 @@ def harvest_discrepancies(options):
         atomic_write(options.report, (dump(audit) + "\n").encode())
     print(f"{added} added; {len(rows)} discrepancy rows retained in {len(by_lane)} archives")
     if encountered_holds:
-        print(f"{len(encountered_holds)} original sweep 00009555 observations held (dc-uxtku)")
+        print(f"{len(encountered_holds)} observations held (held-observations/)")
     for reason, count in sorted(tally.items()):
         print(f"  {count:7d}  {reason}")
 
